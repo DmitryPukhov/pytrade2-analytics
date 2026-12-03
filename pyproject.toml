@@ -9,6 +9,7 @@ where = ["tools", "pytrade2/pytrade2"]
 name = "pytrade2-analytics"
 version = "0.1"
 dependencies = [
+    "pip",
     "ipykernel",
     "python-dotenv",
     "pandas",
@@ -29,6 +30,7 @@ dependencies = [
     "huobi-sdk",
     "s3fs",
     "boto3",
+    "awswrangler",
     "botocore~=1.37",
     "ta",
     "lightgbm",
